@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Razaki Cooperation - Forever Construction</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8e1;
+            /* Light orange background */
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #ff6600;
+            /* Orange */
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #ffd700;
+            /* Gold color on hover */
+        }
+
+        /* Hero Section with Background Image and Canvas Overlay */
+        .hero {
+            position: relative;
+            height: 100vh;
+            background-image: url("bg.jpeg");
+            /* Good construction building image */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero canvas {
+            width: 80%;
+            /* Squeezed on sides to show background */
+            height: 50%;
+            /* Adjust as needed */
+            background: transparent;
+            /* Transparent canvas */
+        }
+
+        /* Sections */
+        section {
+            padding: 50px 20px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        #location {
+            background-color: #fff3e0;
+            /* Light orange */
+        }
+
+        #about {
+            background-color: #ffe0b2;
+            /* Orange tint */
+        }
+
+        #contact {
+            background-color: #fff3e0;
+            /* Light orange */
+        }
+
+        /* Footer with Social Media */
+        footer {
+            background-color: #ff6600;
+            /* Orange */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 24px;
+            text-decoration: none;
+            transition: transform 0.3s, color 0.3s;
+        }
+
+        .social-icons a:hover {
+            transform: scale(1.2);
+            /* Scale up on hover */
+            color: #ffd700;
+            /* Gold on hover */
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div id="home" class="hero">
+        <canvas id="textCanvas"></canvas>
+    </div>
+
+    <!-- Location Section -->
+    <section id="location">
+        <h2>Our Location</h2>
+        <!-- Google Maps embed for Dodoma, Tanzania -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12648.085785612!2d35.741295517!3d-6.172137995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18542e8b3e8b3e8b%3A0xc80b8f06e177fe62!2sDodoma%2C%20Tanzania!5e0!3m2!1sen!2sus!4v1700000000"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p>Enter your address here: Dodoma, Tanzania</p>
+    </section>
+
+    <!-- About Section with Paragraphs -->
+    <section id="about">
+        <h2>About Razaki Cooperation Forever Construction</h2>
+        <p>Razaki Cooperation Forever Construction is a leading construction and design firm dedicated to building
+            innovative and sustainable structures that stand the test of time. With over 20 years of experience, we
+            specialize in residential, commercial, and industrial projects.</p>
+        <p>Our team of expert engineers, architects, and designers work collaboratively to deliver high-quality results
+            on time and within budget. We prioritize safety, efficiency, and environmental responsibility in every
+            project we undertake.</p>
+        <p>From initial concept to final completion, Razaki Cooperation Forever Construction is your trusted partner in
+            creating spaces that inspire and endure. Contact us today to discuss how we can bring your vision to life.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Residential Construction</li>
+            <li>Commercial Building</li>
+            <li>Interior Design</li>
+            <li>Renovation and Remodeling</li>
+            <li>Sustainable Architecture</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@razakicoop.com (replace with your email)</p>
+        <p>Phone 1: +1 (123) 456-7890 (replace with your number)</p>
+        <p>Phone 2: +255 75253794 (assistant manager)</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Razaki Cooperation Forever Construction. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://x.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        const canvas = document.getElementById('textCanvas');
+        const ctx = canvas.getContext('2d');
+
+        function drawCanvasText() {
+            canvas.width = canvas.clientWidth;
+            canvas.height = canvas.clientHeight;
+
+            // Gradient blue → purple (slanted)
+            const gradient = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+            gradient.addColorStop(0, "blue");
+            gradient.addColorStop(1, "purple");
+
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+
+            ctx.font = "bold 80px Arial";
+            ctx.fillStyle = gradient;
+            ctx.fillText("our Cooperation", canvas.width / 2, canvas.height / 2 - 40);
+
+            ctx.font = "bold 40px Arial";
+            ctx.fillText("Forever Construction", canvas.width / 2, canvas.height / 2 + 40);
+        }
+
+        drawCanvasText();
+        window.addEventListener("resize", drawCanvasText);
+
+        // Scroll animation for sections
+        const sections = document.querySelectorAll('section');
+        const options = { threshold: 0.1 };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, options);
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+
+</body>
+
+</html>
